@@ -9,7 +9,7 @@ A Python project uses MySQL to create an employee record management system which
 **Setup**
 1. Install Python
 2. Install MySQL Connector: pip install mysql-connector-python
-3. Create database &amp; table:
+3. Create database
 
 **sql**
 CREATE DATABASE EmployeeDB;
