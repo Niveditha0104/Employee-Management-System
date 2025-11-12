@@ -25,3 +25,15 @@ CREATE TABLE Employee (
 
 **Run**
 python employee_system.py
+
+**output**
+
+--- Employee Management System ---
+1. Add Employee
+2. View Employees
+3. Update Employee
+4. Delete Employee
+5. Search Employee
+6. Employee Stats
+7. Exit
+Enter your choice (1-7):
